@@ -1,0 +1,66 @@
+<!-- index.html -->
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="card">
+<header>
+<h1>Rock · Paper · Scissors</h1>
+<div class="scoreboard">
+<div class="score"><div style="font-size:12px;color:var(--muted)">You</div><div class="num" id="playerScore">0</div></div>
+<div class="score"><div style="font-size:12px;color:var(--muted)">Computer</div><div class="num" id="computerScore">0</div></div>
+<div class="controls">
+<button class="btn" id="bestOfBtn">Best of 3</button>
+<button class="btn" id="resetBtn">Reset</button>
+</div>
+</div>
+</header>
+
+
+<div class="board">
+<section class="play-area">
+<div style="text-align:center;color:var(--muted);margin-bottom:8px">Pick one:</div>
+<div class="choices">
+<div class="choice" data-choice="rock">✊<div style="font-size:12px;margin-left:8px">Rock</div></div>
+<div class="choice" data-choice="paper">✋<div style="font-size:12px;margin-left:8px">Paper</div></div>
+<div class="choice" data-choice="scissors">✌️<div style="font-size:12px;margin-left:8px">Scissors</div></div>
+</div>
+
+
+<div class="result">
+<div class="text" id="roundText">First to score — let's play!</div>
+<div class="detail" id="detailText">Make a choice to begin.</div>
+</div>
+</section>
+
+
+<aside class="sidebar">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<strong>Match</strong>
+<div class="rounds">Round <span id="roundNum">0</span> / <span id="roundTotal">3</span></div>
+</div>
+<div>
+<strong>History</strong>
+<div class="history" id="history"></div>
+</div>
+
+
+<div>
+<strong>How to play</strong>
+<div style="color:var(--muted);font-size:13px;margin-top:6px">Rock beats Scissors, Scissors beats Paper, Paper beats Rock. First to win majority of rounds wins the match.</div>
+</div>
+</aside>
+</div>
+
+
+<footer>
+<div>Made with ❤️ — Single-file HTML/CSS/JS</div>
+<div><small id="version">v1.0</small></div>
+</footer>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
